@@ -1,3 +1,5 @@
+
+[[Lectures]]
 * [[Day 1 - Aug 30]]
 * [[Day 2 - Sep 1]]
 * [[Day 3 - Sep 6]]
