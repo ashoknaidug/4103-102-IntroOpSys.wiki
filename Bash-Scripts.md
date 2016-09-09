@@ -1,1 +1,1 @@
-<script src="https://gist.github.com/rugbyprof/3609aba7aa420451a53d9f735623f557.js"></script>
+[read_file.sh](https://gist.github.com/rugbyprof/3609aba7aa420451a53d9f735623f557.js)
